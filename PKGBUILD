@@ -48,8 +48,7 @@ prepare() {
 
   # Stability improvements from Flatpak maintainers
   # https://github.com/flathub/net.epson.epsonscan2
-  for file in 0002-Fix-crash \
-              0003-Use-XDG-open-to-open-the-directory \
+  for file in 0003-Use-XDG-open-to-open-the-directory \
               0005-Fix-folder-creation-crash
   do
     patch --directory="$srcdir/$pkgname-$_pkgver" --forward --binary \
