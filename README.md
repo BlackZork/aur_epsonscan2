@@ -2,7 +2,7 @@
 This repo is a mirror/testbench of AUR package for epsonscan2 to test changes in the epsonscan2 source code
 
 Changelog:<br>
-Updated to version 6.7.93.0<br>
+Updated to version 6.7.94.0<br>
 
 First install all depencencies:<br>
 yay -S libjpeg-turbo libpng libtiff libusb qt5-base sane zlib boost cmake qt5-singlecoreapplication rapidjson bbe libharu
