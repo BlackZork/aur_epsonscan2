@@ -1,5 +1,6 @@
 
-This repo is a mirror/testbench of AUR package for epsonscan2 to test changes in the epsonscan2 source code
+This repo is a mirror/testbench of AUR package for epsonscan2 to test changes in the epsonscan2 source code<br>
+DO NOT use this for production environments, use the standard AUR package!
 
 Changelog:<br>
 Updated to version 6.7.94.0<br>
