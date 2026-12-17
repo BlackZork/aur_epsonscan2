@@ -15,7 +15,6 @@ makedepends=('bbe' 'boost' 'cmake' 'qt5-singlecoreapplication' 'rapidjson')
 conflicts=('epsonscan2-non-free-plugin')
 options=('!buildflags')
 source=('https://download-center.epson.com/f/module/ad39b0da-850b-4e39-b8e0-500dd0ac1167/epsonscan2-6.7.94.0-1.src.tar.gz'
-        '0002-Fix-crash.patch'
         '0003-Use-XDG-open-to-open-the-directory.patch'
         '0005-Fix-folder-creation-crash.patch'
         '0006-Fix-crash-no-serial-number.patch'
@@ -23,7 +22,6 @@ source=('https://download-center.epson.com/f/module/ad39b0da-850b-4e39-b8e0-500d
 source_armv7h=('https://download-center.epson.com/f/module/64a489a9-661d-41fb-afd5-09da5e1a32d5/epsonscan2-bundle-6.7.94.0.armv7l.deb.tar.gz')
 source_x86_64=('https://download-center.epson.com/f/module/4c785440-32b9-4e17-bb60-5a82c92341dc/epsonscan2-bundle-6.7.94.0.x86_64.deb.tar.gz')
 b2sums=('2ee1c91bce7a153510714a548e48111bdff605cf2f0d05388a92714043c0ca41a4a41df0660d84c7f44c844af785b499772ef8d54773076fb2303c79b555ccb4'
-        'c763f16b2fac22b7ac0093228142a516222dc044533b7b320087f87b0fcad1f614ea93210f544f093f3e07c89220ab097901628a4d5dc57213bae505c4bebd58'
         'e398e821704599be0b6ba9192c32411f92650f2e455b088718ba4b643562c21bc02044df30affe2b7ea99069cd0c1c59902e586e9de7e1bb9b3e0ae013c9e30d'
         '5e2af573e616a6afaeb4b9035e54f5a0e05684f194a5fac52eb9ced619fdc156a62ab22bcf62af14a058f74d80a6606abf5e056ea720109c013624802d4b62e5'
         '282a18ad086446f290d795141d63235e67416cea894945d2c65dac7ffa36b3288ef920ef627df349f06e5f482b16e8fa6dbd0064db4b701437a01b913bd8a3fb'
